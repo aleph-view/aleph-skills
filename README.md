@@ -47,10 +47,14 @@ Each package carries a version in its front matter. Review the [change history](
 |---|---|---|---|
 | Research | Market | [token-analysis](research/market/token-analysis/SKILL.md) | 1.0.2 |
 | Research | Market | [token-discovery](research/market/token-discovery/SKILL.md) | 1.0.2 |
+| Skills | DeFi Protocols | [chain-ecosystem-analysis](skills/defi-protocols/chain-ecosystem-analysis/SKILL.md) | 1.1.0 |
+| Skills | DeFi Protocols | [defi-protocol-economics](skills/defi-protocols/defi-protocol-economics/SKILL.md) | 1.1.0 |
 | Skills | Institutional Capital | [corporate-crypto-treasury-analysis](skills/institutional-capital/corporate-crypto-treasury-analysis/SKILL.md) | 1.0.1 |
+| Skills | Institutional Capital | [venture-funding-and-investor-activity](skills/institutional-capital/venture-funding-and-investor-activity/SKILL.md) | 1.1.0 |
 | Skills | Market Analysis | [asset-identity-and-valuation](skills/market-analysis/asset-identity-and-valuation/SKILL.md) | 1.2.2 |
 | Skills | Market Analysis | [catalyst-calendar-and-status-tracking](skills/market-analysis/catalyst-calendar-and-status-tracking/SKILL.md) | 1.1.0 |
 | Skills | Market Analysis | [centralized-perpetual-market-discovery](skills/market-analysis/centralized-perpetual-market-discovery/SKILL.md) | 1.0.0 |
+| Skills | Market Analysis | [cross-venue-funding-comparison](skills/market-analysis/cross-venue-funding-comparison/SKILL.md) | 1.1.0 |
 | Skills | Market Analysis | [crypto-market-overview](skills/market-analysis/crypto-market-overview/SKILL.md) | 2.1.0 |
 | Skills | Market Analysis | [crypto-news-discovery](skills/market-analysis/crypto-news-discovery/SKILL.md) | 1.1.0 |
 | Skills | Market Analysis | [funding-basis-and-open-interest](skills/market-analysis/funding-basis-and-open-interest/SKILL.md) | 1.1.1 |
