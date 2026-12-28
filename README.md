@@ -47,10 +47,13 @@ Each package carries a version in its front matter. Review the [change history](
 |---|---|---|---|
 | Research | Market | [token-analysis](research/market/token-analysis/SKILL.md) | 1.0.2 |
 | Research | Market | [token-discovery](research/market/token-discovery/SKILL.md) | 1.0.2 |
+| Skills | DeFi Protocols | [chain-capital-flow-analysis](skills/defi-protocols/chain-capital-flow-analysis/SKILL.md) | 1.1.0 |
 | Skills | DeFi Protocols | [chain-ecosystem-analysis](skills/defi-protocols/chain-ecosystem-analysis/SKILL.md) | 1.1.0 |
 | Skills | DeFi Protocols | [chain-ecosystem-discovery](skills/defi-protocols/chain-ecosystem-discovery/SKILL.md) | 1.1.0 |
+| Skills | DeFi Protocols | [defi-lending-risk](skills/defi-protocols/defi-lending-risk/SKILL.md) | 1.1.0 |
 | Skills | DeFi Protocols | [defi-protocol-economics](skills/defi-protocols/defi-protocol-economics/SKILL.md) | 1.1.0 |
 | Skills | DeFi Protocols | [defi-protocol-growth](skills/defi-protocols/defi-protocol-growth/SKILL.md) | 1.1.0 |
+| Skills | DeFi Protocols | [defi-yield-and-exit](skills/defi-protocols/defi-yield-and-exit/SKILL.md) | 1.1.0 |
 | Skills | Institutional Capital | [corporate-crypto-treasury-analysis](skills/institutional-capital/corporate-crypto-treasury-analysis/SKILL.md) | 1.0.1 |
 | Skills | Institutional Capital | [venture-funding-and-investor-activity](skills/institutional-capital/venture-funding-and-investor-activity/SKILL.md) | 1.1.0 |
 | Skills | Market Analysis | [asset-identity-and-valuation](skills/market-analysis/asset-identity-and-valuation/SKILL.md) | 1.2.2 |
@@ -64,8 +67,10 @@ Each package carries a version in its front matter. Review the [change history](
 | Skills | Market Analysis | [market-capital-flows](skills/market-analysis/market-capital-flows/SKILL.md) | 2.1.0 |
 | Skills | Market Analysis | [market-leverage-and-risk](skills/market-analysis/market-leverage-and-risk/SKILL.md) | 2.2.0 |
 | Skills | Market Analysis | [news-and-event-impact](skills/market-analysis/news-and-event-impact/SKILL.md) | 1.1.2 |
+| Skills | Market Analysis | [onchain-liquidation-review](skills/market-analysis/onchain-liquidation-review/SKILL.md) | 1.1.0 |
 | Skills | Market Analysis | [onchain-perpetual-market-discovery](skills/market-analysis/onchain-perpetual-market-discovery/SKILL.md) | 1.0.0 |
 | Skills | Market Analysis | [onchain-perpetual-market-structure](skills/market-analysis/onchain-perpetual-market-structure/SKILL.md) | 1.0.0 |
+| Skills | Market Analysis | [perpetual-trader-profile](skills/market-analysis/perpetual-trader-profile/SKILL.md) | 1.1.0 |
 | Skills | Market Analysis | [perpetual-whale-activity-discovery](skills/market-analysis/perpetual-whale-activity-discovery/SKILL.md) | 1.1.0 |
 | Skills | Market Analysis | [relative-returns-and-drawdowns](skills/market-analysis/relative-returns-and-drawdowns/SKILL.md) | 1.2.1 |
 | Skills | Market Analysis | [rwa-market-asset-analysis](skills/market-analysis/rwa-market-asset-analysis/SKILL.md) | 1.0.0 |
