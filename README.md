@@ -48,13 +48,19 @@ Each package carries a version in its front matter. Review the [change history](
 | Research | Market | [token-analysis](research/market/token-analysis/SKILL.md) | 1.0.2 |
 | Research | Market | [token-discovery](research/market/token-discovery/SKILL.md) | 1.0.2 |
 | Skills | Market Analysis | [asset-identity-and-valuation](skills/market-analysis/asset-identity-and-valuation/SKILL.md) | 1.2.2 |
+| Skills | Market Analysis | [catalyst-calendar-and-status-tracking](skills/market-analysis/catalyst-calendar-and-status-tracking/SKILL.md) | 1.1.0 |
+| Skills | Market Analysis | [centralized-perpetual-market-discovery](skills/market-analysis/centralized-perpetual-market-discovery/SKILL.md) | 1.0.0 |
 | Skills | Market Analysis | [crypto-market-overview](skills/market-analysis/crypto-market-overview/SKILL.md) | 2.1.0 |
+| Skills | Market Analysis | [crypto-news-discovery](skills/market-analysis/crypto-news-discovery/SKILL.md) | 1.1.0 |
 | Skills | Market Analysis | [funding-basis-and-open-interest](skills/market-analysis/funding-basis-and-open-interest/SKILL.md) | 1.1.1 |
 | Skills | Market Analysis | [market-breadth-and-rotation](skills/market-analysis/market-breadth-and-rotation/SKILL.md) | 2.1.2 |
+| Skills | Market Analysis | [market-capital-flows](skills/market-analysis/market-capital-flows/SKILL.md) | 2.1.0 |
 | Skills | Market Analysis | [news-and-event-impact](skills/market-analysis/news-and-event-impact/SKILL.md) | 1.1.2 |
 | Skills | Market Analysis | [relative-returns-and-drawdowns](skills/market-analysis/relative-returns-and-drawdowns/SKILL.md) | 1.2.1 |
 | Skills | Market Analysis | [single-asset-research](skills/market-analysis/single-asset-research/SKILL.md) | 1.0.0 |
 | Skills | Market Analysis | [spot-liquidity-and-spreads](skills/market-analysis/spot-liquidity-and-spreads/SKILL.md) | 1.1.2 |
+| Skills | Market Analysis | [stablecoin-market-risk-analysis](skills/market-analysis/stablecoin-market-risk-analysis/SKILL.md) | 1.0.0 |
+| Skills | Market Analysis | [token-supply-and-emission-analysis](skills/market-analysis/token-supply-and-emission-analysis/SKILL.md) | 1.0.0 |
 | Skills | Market Analysis | [trading-volume-and-turnover](skills/market-analysis/trading-volume-and-turnover/SKILL.md) | 1.2.1 |
 | Skills | On-chain Analysis | [buy-sell-pressure-analysis](skills/on-chain-analysis/buy-sell-pressure-analysis/SKILL.md) | 2.7.2 |
 | Skills | On-chain Analysis | [execution-cost-analysis](skills/on-chain-analysis/execution-cost-analysis/SKILL.md) | 1.4.1 |
