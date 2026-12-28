@@ -47,6 +47,7 @@ Each package carries a version in its front matter. Review the [change history](
 |---|---|---|---|
 | Research | Market | [token-analysis](research/market/token-analysis/SKILL.md) | 1.0.2 |
 | Research | Market | [token-discovery](research/market/token-discovery/SKILL.md) | 1.0.2 |
+| Skills | Institutional Capital | [corporate-crypto-treasury-analysis](skills/institutional-capital/corporate-crypto-treasury-analysis/SKILL.md) | 1.0.1 |
 | Skills | Market Analysis | [asset-identity-and-valuation](skills/market-analysis/asset-identity-and-valuation/SKILL.md) | 1.2.2 |
 | Skills | Market Analysis | [catalyst-calendar-and-status-tracking](skills/market-analysis/catalyst-calendar-and-status-tracking/SKILL.md) | 1.1.0 |
 | Skills | Market Analysis | [centralized-perpetual-market-discovery](skills/market-analysis/centralized-perpetual-market-discovery/SKILL.md) | 1.0.0 |
@@ -55,7 +56,9 @@ Each package carries a version in its front matter. Review the [change history](
 | Skills | Market Analysis | [funding-basis-and-open-interest](skills/market-analysis/funding-basis-and-open-interest/SKILL.md) | 1.1.1 |
 | Skills | Market Analysis | [market-breadth-and-rotation](skills/market-analysis/market-breadth-and-rotation/SKILL.md) | 2.1.2 |
 | Skills | Market Analysis | [market-capital-flows](skills/market-analysis/market-capital-flows/SKILL.md) | 2.1.0 |
+| Skills | Market Analysis | [market-leverage-and-risk](skills/market-analysis/market-leverage-and-risk/SKILL.md) | 2.2.0 |
 | Skills | Market Analysis | [news-and-event-impact](skills/market-analysis/news-and-event-impact/SKILL.md) | 1.1.2 |
+| Skills | Market Analysis | [onchain-perpetual-market-discovery](skills/market-analysis/onchain-perpetual-market-discovery/SKILL.md) | 1.0.0 |
 | Skills | Market Analysis | [onchain-perpetual-market-structure](skills/market-analysis/onchain-perpetual-market-structure/SKILL.md) | 1.0.0 |
 | Skills | Market Analysis | [relative-returns-and-drawdowns](skills/market-analysis/relative-returns-and-drawdowns/SKILL.md) | 1.2.1 |
 | Skills | Market Analysis | [rwa-market-asset-analysis](skills/market-analysis/rwa-market-asset-analysis/SKILL.md) | 1.0.0 |
@@ -70,6 +73,7 @@ Each package carries a version in its front matter. Review the [change history](
 | Skills | On-chain Analysis | [onchain-token-deep-analysis](skills/on-chain-analysis/onchain-token-deep-analysis/SKILL.md) | 1.2.3 |
 | Skills | On-chain Analysis | [pool-liquidity-analysis](skills/on-chain-analysis/pool-liquidity-analysis/SKILL.md) | 1.4.3 |
 | Skills | On-chain Analysis | [price-performance-analysis](skills/on-chain-analysis/price-performance-analysis/SKILL.md) | 3.3.1 |
+| Skills | On-chain Analysis | [smart-money-tracking](skills/on-chain-analysis/smart-money-tracking/SKILL.md) | 0.5.0 |
 | Skills | On-chain Analysis | [token-basic-information-analysis](skills/on-chain-analysis/token-basic-information-analysis/SKILL.md) | 3.0.1 |
 | Skills | On-chain Analysis | [token-narrative-analysis](skills/on-chain-analysis/token-narrative-analysis/SKILL.md) | 1.0.2 |
 | Skills | On-chain Analysis | [token-security-review](skills/on-chain-analysis/token-security-review/SKILL.md) | 3.0.2 |
@@ -78,5 +82,10 @@ Each package carries a version in its front matter. Review the [change history](
 | Skills | Token Discovery | [new-token-launch-screening](skills/token-discovery/new-token-launch-screening/SKILL.md) | 1.2.3 |
 | Skills | Token Discovery | [trending-asset-screening](skills/token-discovery/trending-asset-screening/SKILL.md) | 2.1.4 |
 | Skills | Token Discovery | [trending-token-screening](skills/token-discovery/trending-token-screening/SKILL.md) | 1.1.1 |
+| Skills | Wallet Analytics | [portfolio-activity-analysis](skills/wallet-analytics/portfolio-activity-analysis/SKILL.md) | 1.2.1 |
+| Skills | Wallet Analytics | [portfolio-asset-analysis](skills/wallet-analytics/portfolio-asset-analysis/SKILL.md) | 1.2.1 |
+| Skills | Wallet Analytics | [portfolio-performance-attribution](skills/wallet-analytics/portfolio-performance-attribution/SKILL.md) | 1.2.1 |
+| Skills | Wallet Analytics | [portfolio-risk-analysis](skills/wallet-analytics/portfolio-risk-analysis/SKILL.md) | 1.2.1 |
+| Skills | Wallet Analytics | [smart-money-wallet-discovery](skills/wallet-analytics/smart-money-wallet-discovery/SKILL.md) | 2.1.0 |
 
 Original author and license notices remain with their respective works. Access to a data source depends on its terms and your Aleph plan.
