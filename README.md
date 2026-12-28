@@ -56,7 +56,9 @@ Each package carries a version in its front matter. Review the [change history](
 | Skills | Market Analysis | [market-breadth-and-rotation](skills/market-analysis/market-breadth-and-rotation/SKILL.md) | 2.1.2 |
 | Skills | Market Analysis | [market-capital-flows](skills/market-analysis/market-capital-flows/SKILL.md) | 2.1.0 |
 | Skills | Market Analysis | [news-and-event-impact](skills/market-analysis/news-and-event-impact/SKILL.md) | 1.1.2 |
+| Skills | Market Analysis | [onchain-perpetual-market-structure](skills/market-analysis/onchain-perpetual-market-structure/SKILL.md) | 1.0.0 |
 | Skills | Market Analysis | [relative-returns-and-drawdowns](skills/market-analysis/relative-returns-and-drawdowns/SKILL.md) | 1.2.1 |
+| Skills | Market Analysis | [rwa-market-asset-analysis](skills/market-analysis/rwa-market-asset-analysis/SKILL.md) | 1.0.0 |
 | Skills | Market Analysis | [single-asset-research](skills/market-analysis/single-asset-research/SKILL.md) | 1.0.0 |
 | Skills | Market Analysis | [spot-liquidity-and-spreads](skills/market-analysis/spot-liquidity-and-spreads/SKILL.md) | 1.1.2 |
 | Skills | Market Analysis | [stablecoin-market-risk-analysis](skills/market-analysis/stablecoin-market-risk-analysis/SKILL.md) | 1.0.0 |
