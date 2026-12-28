@@ -66,6 +66,7 @@ Each package carries a version in its front matter. Review the [change history](
 | Skills | Market Analysis | [spot-liquidity-and-spreads](skills/market-analysis/spot-liquidity-and-spreads/SKILL.md) | 1.1.2 |
 | Skills | Market Analysis | [stablecoin-market-risk-analysis](skills/market-analysis/stablecoin-market-risk-analysis/SKILL.md) | 1.0.0 |
 | Skills | Market Analysis | [token-supply-and-emission-analysis](skills/market-analysis/token-supply-and-emission-analysis/SKILL.md) | 1.0.0 |
+| Skills | Market Analysis | [token-unlock-and-allocation-analysis](skills/market-analysis/token-unlock-and-allocation-analysis/SKILL.md) | 1.1.0 |
 | Skills | Market Analysis | [trading-volume-and-turnover](skills/market-analysis/trading-volume-and-turnover/SKILL.md) | 1.2.1 |
 | Skills | On-chain Analysis | [buy-sell-pressure-analysis](skills/on-chain-analysis/buy-sell-pressure-analysis/SKILL.md) | 2.7.2 |
 | Skills | On-chain Analysis | [execution-cost-analysis](skills/on-chain-analysis/execution-cost-analysis/SKILL.md) | 1.4.1 |
@@ -77,6 +78,7 @@ Each package carries a version in its front matter. Review the [change history](
 | Skills | On-chain Analysis | [token-basic-information-analysis](skills/on-chain-analysis/token-basic-information-analysis/SKILL.md) | 3.0.1 |
 | Skills | On-chain Analysis | [token-narrative-analysis](skills/on-chain-analysis/token-narrative-analysis/SKILL.md) | 1.0.2 |
 | Skills | On-chain Analysis | [token-security-review](skills/on-chain-analysis/token-security-review/SKILL.md) | 3.0.2 |
+| Skills | Token Discovery | [airdrop-discovery-and-analysis](skills/token-discovery/airdrop-discovery-and-analysis/SKILL.md) | 1.1.0 |
 | Skills | Token Discovery | [market-sector-discovery](skills/token-discovery/market-sector-discovery/SKILL.md) | 1.5.0 |
 | Skills | Token Discovery | [meme-token-anomaly-detection](skills/token-discovery/meme-token-anomaly-detection/SKILL.md) | 1.0.4 |
 | Skills | Token Discovery | [new-token-launch-screening](skills/token-discovery/new-token-launch-screening/SKILL.md) | 1.2.3 |
