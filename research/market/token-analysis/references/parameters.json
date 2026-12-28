@@ -1,0 +1,231 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "token": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "One token name, symbol or full contract address, as supplied by the user."
+    },
+    "question": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Question about the selected asset."
+    },
+    "discovery_report": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{32}$",
+      "description": "Original screening receipt for a selected asset."
+    },
+    "screening_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "observed_at",
+        "board_interval",
+        "measurement_window",
+        "metric",
+        "reading",
+        "unit",
+        "benchmark",
+        "reason"
+      ],
+      "description": "The primary signal that selected this pool. Cite its source using discovery_report when available.",
+      "properties": {
+        "observed_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp anchoring the board row. Specify time_basis when using retrieval or save time."
+        },
+        "time_basis": {
+          "enum": [
+            "provider_observation",
+            "retrieved_at",
+            "saved_at"
+          ],
+          "description": "Provenance of the timestamp. A save time alone leaves the exact provider cutoff unknown."
+        },
+        "position": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Original one-based board position when available."
+        },
+        "board_interval": {
+          "enum": [
+            "5m",
+            "1h",
+            "6h",
+            "24h"
+          ]
+        },
+        "measurement_window": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Period of the observed signal."
+        },
+        "metric": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "reading": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "benchmark": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Comparison value with its unit and basis."
+        },
+        "reason": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Why this reading qualified and any supporting signals."
+        },
+        "calculation_receipt": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{32}$",
+          "description": "Saved screening calculation containing every rule hit for this original pool position."
+        }
+      }
+    },
+    "study_period": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "The requested observation period. Honor a selected discovery window for its original observations. For an open review of a token use the latest covered completed 24h and a comparable prior window where available."
+    },
+    "network": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "A user-supplied network constraint for identity resolution."
+    },
+    "pool": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "A pool address to resolve the subject or to include with an identified token."
+    },
+    "side": {
+      "type": "string",
+      "enum": [
+        "base",
+        "quote"
+      ],
+      "description": "The user's choice of the token to study in the supplied pool."
+    },
+    "asset": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Coin name or symbol for identity resolution."
+    },
+    "coin_id": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Exact market asset ID including an ID selected from discovery."
+    },
+    "platform": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Market platform ID for the supplied contract."
+    },
+    "contract_address": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Full token address on the supplied platform."
+    },
+    "start": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Inclusive starting timestamp with UTC offset. For the original discovery signal, preserve its recorded measurement window. For a general market study use seven days before the cutoff. For a general on-chain study use the last covered 24 hours."
+    },
+    "end": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Inclusive cutoff with UTC offset. Defaults to the last completed UTC hour for a current study. Use the original scan time for a question about why the coin qualified then."
+    },
+    "benchmark_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "description": "Market IDs of benchmarks or peers to compare at aligned endpoints."
+    }
+  },
+  "anyOf": [
+    {
+      "required": [
+        "token"
+      ]
+    },
+    {
+      "required": [
+        "pool"
+      ]
+    },
+    {
+      "required": [
+        "asset"
+      ]
+    },
+    {
+      "required": [
+        "coin_id"
+      ]
+    },
+    {
+      "required": [
+        "platform",
+        "contract_address"
+      ]
+    }
+  ],
+  "dependentRequired": {
+    "side": [
+      "pool"
+    ],
+    "screening_evidence": [
+      "token",
+      "network",
+      "pool",
+      "side"
+    ],
+    "platform": [
+      "contract_address"
+    ],
+    "contract_address": [
+      "platform"
+    ]
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": [
+          "discovery_report"
+        ]
+      },
+      "then": {
+        "anyOf": [
+          {
+            "required": [
+              "coin_id"
+            ]
+          },
+          {
+            "required": [
+              "token"
+            ]
+          },
+          {
+            "required": [
+              "pool"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

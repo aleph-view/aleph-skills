@@ -1,0 +1,391 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "networks": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9_-]*$"
+      },
+      "description": "Requested networks. Without an explicit network use the global pool board and Solana Meme board."
+    },
+    "discovery_source": {
+      "enum": [
+        "both",
+        "onchain",
+        "meme",
+        "onchain_token",
+        "meme_token",
+        "geckoterminal",
+        "gmgn"
+      ],
+      "default": "both",
+      "description": "Select both boards, onchain for pools or meme for contracts. The earlier onchain_token and geckoterminal values select pools. The earlier meme_token and gmgn values select contracts."
+    },
+    "question": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "The user's discovery question, including any explicit comparison or ordering."
+    },
+    "board_interval": {
+      "enum": [
+        "5m",
+        "1h",
+        "6h",
+        "24h"
+      ],
+      "default": "6h",
+      "description": "Ranking interval for the selected board."
+    },
+    "window": {
+      "deprecated": true,
+      "enum": [
+        "5m",
+        "1h",
+        "6h",
+        "24h"
+      ],
+      "description": "Alias for board_interval."
+    },
+    "scan_limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 20,
+      "description": "Positions per on-chain board. The pool board ranks pools and the Meme board ranks token contracts."
+    },
+    "measurement_window": {
+      "enum": [
+        "5m",
+        "15m",
+        "30m",
+        "1h",
+        "6h",
+        "24h"
+      ],
+      "description": "Optional measurement window. The default rules start with the board period and use the longest supported complete window for young pools. Explicit custom measurements use their requested window when covered."
+    },
+    "metrics": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "volume_usd",
+          "price_change_pct",
+          "buys",
+          "sells",
+          "swaps",
+          "unique_traders",
+          "exposure_minutes",
+          "volume_usd_per_minute",
+          "average_swap_usd",
+          "buy_sell_count_ratio"
+        ]
+      },
+      "description": "Optional rolling measurements to return per token. Omit for all. Identities and snapshot fields accompany every selection."
+    },
+    "comparison_window": {
+      "enum": [
+        "15m",
+        "30m",
+        "1h",
+        "6h",
+        "24h"
+      ],
+      "description": "Optional longer enclosing window for preceding-period comparisons of turnover pace, swap frequency and average trade size."
+    },
+    "result_limit": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "const": "all"
+        }
+      ],
+      "default": "all",
+      "description": "Maximum number of ranked names to display."
+    },
+    "investigation_limit": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "const": "all"
+        }
+      ],
+      "default": "all",
+      "description": "Number of qualifying pools to investigate after screening. Zero requests an initial screen only."
+    },
+    "board_receipts": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{32}$"
+      },
+      "description": "Optional existing input boards matching the requested population and time."
+    },
+    "direction": {
+      "type": "string",
+      "enum": [
+        "both",
+        "gainers",
+        "decliners"
+      ],
+      "description": "Accepted for compatibility. The board is ranked by search interest.",
+      "deprecated": true
+    },
+    "execution_mode": {
+      "type": "string",
+      "enum": [
+        "one_time",
+        "scheduled"
+      ],
+      "default": "one_time",
+      "description": "Read the latest search board or compare complete observations."
+    },
+    "board_receipt": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{32}$",
+      "description": "Original search board receipt for replay."
+    },
+    "previous_report": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{32}$",
+      "description": "Prior valid calculation for the selected market search series."
+    },
+    "series_id": {
+      "type": "string",
+      "minLength": 1,
+      "default": "global-coin-search",
+      "description": "Saved market search series identifier."
+    },
+    "scope": {
+      "enum": [
+        "onchain",
+        "market",
+        "both"
+      ],
+      "description": "Clarify the population if the question leaves the scope open."
+    },
+    "depth": {
+      "enum": [
+        "screen",
+        "full"
+      ],
+      "description": "For a full study carry the original evidence into Token Analysis."
+    }
+  },
+  "dependentRequired": {
+    "comparison_window": [
+      "measurement_window"
+    ]
+  },
+  "allOf": [
+    {
+      "not": {
+        "required": [
+          "window",
+          "board_interval"
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "comparison_window"
+        ]
+      },
+      "then": {
+        "anyOf": [
+          {
+            "properties": {
+              "measurement_window": {
+                "const": "5m"
+              }
+            }
+          },
+          {
+            "properties": {
+              "measurement_window": {
+                "const": "15m"
+              },
+              "comparison_window": {
+                "enum": [
+                  "30m",
+                  "1h",
+                  "6h",
+                  "24h"
+                ]
+              }
+            }
+          },
+          {
+            "properties": {
+              "measurement_window": {
+                "const": "30m"
+              },
+              "comparison_window": {
+                "enum": [
+                  "1h",
+                  "6h",
+                  "24h"
+                ]
+              }
+            }
+          },
+          {
+            "properties": {
+              "measurement_window": {
+                "const": "1h"
+              },
+              "comparison_window": {
+                "enum": [
+                  "6h",
+                  "24h"
+                ]
+              }
+            }
+          },
+          {
+            "properties": {
+              "measurement_window": {
+                "const": "6h"
+              },
+              "comparison_window": {
+                "const": "24h"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "previous_report"
+        ]
+      },
+      "then": {
+        "required": [
+          "execution_mode"
+        ],
+        "properties": {
+          "execution_mode": {
+            "const": "scheduled"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "scope": {
+            "const": "onchain"
+          }
+        },
+        "required": [
+          "scope"
+        ]
+      },
+      "then": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "board_receipt"
+              ]
+            },
+            {
+              "required": [
+                "direction"
+              ]
+            },
+            {
+              "required": [
+                "previous_report"
+              ]
+            },
+            {
+              "required": [
+                "series_id"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "scope": {
+            "const": "market"
+          }
+        },
+        "required": [
+          "scope"
+        ]
+      },
+      "then": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "board_interval"
+              ]
+            },
+            {
+              "required": [
+                "board_receipts"
+              ]
+            },
+            {
+              "required": [
+                "comparison_window"
+              ]
+            },
+            {
+              "required": [
+                "discovery_source"
+              ]
+            },
+            {
+              "required": [
+                "measurement_window"
+              ]
+            },
+            {
+              "required": [
+                "metrics"
+              ]
+            },
+            {
+              "required": [
+                "networks"
+              ]
+            },
+            {
+              "required": [
+                "scan_limit"
+              ]
+            },
+            {
+              "required": [
+                "window"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
