@@ -10,7 +10,7 @@ By combining data and analytical methods, Aleph enables your agent to discover o
 
 ## Skills & Research
 
-Aleph currently provides **54 Skills and 2 Research workflows** across six areas:
+Aleph currently provides **69 Skills and 2 Research workflows** across six areas:
 
 - **Token Discovery**: Trending tokens, market sectors, new launches, and unusual trading activity.
 - **Market Analysis**: Market trends, derivatives, capital flows, tokenomics, and news.
